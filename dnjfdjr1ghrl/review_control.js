@@ -19,6 +19,7 @@ window.CG_REVIEW = {
     }
   ],
   "pinned": [
+    2845,
     2842,
     2825,
     2809,
@@ -40,13 +41,13 @@ window.CG_REVIEW = {
   "stats": {
     "11": {
       "avg": 4.86,
-      "cnt": 1794
+      "cnt": 1795
     },
     "18": {
       "avg": 4.86,
-      "cnt": 1794
+      "cnt": 1795
     }
   },
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "remote": "https://dycompany-kr.github.io/review-feed/dnjfdjr1ghrl/"
 };
