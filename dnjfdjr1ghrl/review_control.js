@@ -1733,20 +1733,21 @@ window.CG_REVIEW = {
   "hidden": [
     2850,
     2826,
-    2871
+    2871,
+    2873
   ],
   "minPoint": 0,
   "stats": {
     "11": {
       "avg": 4.86,
-      "cnt": 1839
+      "cnt": 1840
     },
     "18": {
       "avg": 4.86,
-      "cnt": 1839
+      "cnt": 1840
     }
   },
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "remote": "https://dycompany-kr.github.io/review-feed/dnjfdjr1ghrl/",
   "pinnedBy": {}
 };
