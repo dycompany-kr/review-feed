@@ -1739,15 +1739,15 @@ window.CG_REVIEW = {
   "minPoint": 0,
   "stats": {
     "11": {
-      "avg": 4.86,
-      "cnt": 1840
+      "avg": 4.85,
+      "cnt": 1842
     },
     "18": {
-      "avg": 4.86,
-      "cnt": 1840
+      "avg": 4.85,
+      "cnt": 1842
     }
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "remote": "https://dycompany-kr.github.io/review-feed/dnjfdjr1ghrl/",
   "pinnedBy": {}
 };
