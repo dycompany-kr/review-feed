@@ -19,6 +19,7 @@ window.CG_REVIEW = {
     }
   ],
   "pinned": [
+    2878,
     2876,
     2866,
     2863,
@@ -1739,8 +1740,7 @@ window.CG_REVIEW = {
     2850,
     2826,
     2871,
-    2873,
-    2878
+    2873
   ],
   "minPoint": 0,
   "stats": {
@@ -1755,5 +1755,8 @@ window.CG_REVIEW = {
   },
   "updated": "2026-12-09",
   "remote": "https://dycompany-kr.github.io/review-feed/dnjfdjr1ghrl/",
-  "pinnedBy": {}
+  "pinnedBy": {},
+  "pinTop": [
+    2878
+  ]
 };
